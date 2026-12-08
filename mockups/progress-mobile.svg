@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title description" xml:lang="pl">
+<title id="title">Progress · Core Tracker · telefon</title>
+<desc id="description">Statyczna makieta widoku Progress. Statystyki i historia wykonanych zadań. Nawigacja dolna prowadzi do widoków Dashboard, Planner i Progress.</desc>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#0C111A" stroke="none"/>
+<text x="20" y="40" fill="#F4F7FB" font-size="20" font-weight="750" text-anchor="start">Core Tracker</text>
+<path d="M0 61H390" fill="none" stroke="#2C3949" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#171F2C" stroke="#2C3949"/>
+<g transform="translate(60 779)">
+<path d="M2 9l8-6 8 6v8H2z M8 17v-5h4v5" fill="none" stroke="#93A4B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="817" fill="#93A4B8" font-size="12" font-weight="700" text-anchor="middle">Dashboard</text>
+<g transform="translate(185 779)">
+<path d="M3 5h14v13H3z M3 9h14 M7 3v4 M13 3v4" fill="none" stroke="#93A4B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="195" y="817" fill="#93A4B8" font-size="12" font-weight="700" text-anchor="middle">Planner</text>
+<rect x="260" y="772" width="120" height="56" rx="10" fill="#67D8ED" fill-opacity="0.12" stroke="none"/>
+<g transform="translate(310 779)">
+<path d="M4 17v-4 M10 17V8 M16 17V3" fill="none" stroke="#67D8ED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="320" y="817" fill="#67D8ED" font-size="12" font-weight="700" text-anchor="middle">Progress</text>
+<text x="20" y="106" fill="#F4F7FB" font-size="31" font-weight="750" text-anchor="start">Twój postęp</text>
+<text x="20" y="133" fill="#93A4B8" font-size="14" font-weight="500" text-anchor="start">Statystyki i historia wykonanych zadań.</text>
+<rect x="20" y="158" width="111.33333333333333" height="102" rx="14" fill="#171F2C" stroke="#2C3949"/>
+<text x="75.66666666666666" y="205" fill="#67D8ED" font-size="30" font-weight="750" text-anchor="middle">2 dni</text>
+<text x="75.66666666666666" y="232" fill="#93A4B8" font-size="11" font-weight="650" text-anchor="middle">Aktualna seria</text>
+<rect x="139.33333333333331" y="158" width="111.33333333333333" height="102" rx="14" fill="#171F2C" stroke="#2C3949"/>
+<text x="194.99999999999997" y="205" fill="#67D8ED" font-size="30" font-weight="750" text-anchor="middle">2</text>
+<text x="194.99999999999997" y="232" fill="#93A4B8" font-size="11" font-weight="650" text-anchor="middle">Zaliczone dni</text>
+<rect x="258.66666666666663" y="158" width="111.33333333333333" height="102" rx="14" fill="#171F2C" stroke="#2C3949"/>
+<text x="314.3333333333333" y="205" fill="#67D8ED" font-size="30" font-weight="750" text-anchor="middle">6</text>
+<text x="314.3333333333333" y="232" fill="#93A4B8" font-size="11" font-weight="650" text-anchor="middle">Wykonane zadania</text>
+<rect x="20" y="282" width="350" height="364" rx="14" fill="#171F2C" stroke="#2C3949"/>
+<text x="36" y="318" fill="#F4F7FB" font-size="19" font-weight="750" text-anchor="start">Historia wykonanych zadań</text>
+<text x="36" y="357" fill="#F4F7FB" font-size="15" font-weight="750" text-anchor="start">7 grudnia 2026</text>
+<text x="354" y="357" fill="#67D8ED" font-size="13" font-weight="700" text-anchor="end">Dzień zaliczony</text>
+<rect x="36" y="370" width="318" height="50" rx="9" fill="#171F2C" stroke="#2C3949"/>
+<rect x="48" y="387" width="16" height="16" rx="4" fill="#67D8ED" stroke="#67D8ED"/>
+<path d="M52 395l3 3 5-6" fill="none" stroke="#0C111A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="401" fill="#93A4B8" font-size="14" font-weight="600" text-anchor="start">Uporządkować notatki</text>
+<rect x="36" y="430" width="318" height="50" rx="9" fill="#171F2C" stroke="#2C3949"/>
+<rect x="48" y="447" width="16" height="16" rx="4" fill="#67D8ED" stroke="#67D8ED"/>
+<path d="M52 455l3 3 5-6" fill="none" stroke="#0C111A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="461" fill="#93A4B8" font-size="14" font-weight="600" text-anchor="start">Sprawdzić wymagania projektu</text>
+<text x="36" y="517" fill="#F4F7FB" font-size="15" font-weight="750" text-anchor="start">6 grudnia 2026</text>
+<text x="354" y="517" fill="#67D8ED" font-size="13" font-weight="700" text-anchor="end">Dzień zaliczony</text>
+<rect x="36" y="530" width="318" height="50" rx="9" fill="#171F2C" stroke="#2C3949"/>
+<rect x="48" y="547" width="16" height="16" rx="4" fill="#67D8ED" stroke="#67D8ED"/>
+<path d="M52 555l3 3 5-6" fill="none" stroke="#0C111A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="561" fill="#93A4B8" font-size="14" font-weight="600" text-anchor="start">Rozpisać zakres projektu</text>
+<rect x="36" y="590" width="318" height="50" rx="9" fill="#171F2C" stroke="#2C3949"/>
+<rect x="48" y="607" width="16" height="16" rx="4" fill="#67D8ED" stroke="#67D8ED"/>
+<path d="M52 615l3 3 5-6" fill="none" stroke="#0C111A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="621" fill="#93A4B8" font-size="14" font-weight="600" text-anchor="start">Przygotować szkic nawigacji</text>
+</g>
+</svg>
