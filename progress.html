@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Postęp | Core Tracker</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+<header class="sidebar">
+  <div class="brand">
+    <img src="assets/logo.svg" width="30" height="30" alt="Cyjanowy znak ukończenia zadania">
+    <span>Core Tracker</span>
+  </div>
+  <nav class="site-nav" aria-label="Nawigacja główna">
+    <ul class="nav">
+      <li><a class="nav-link" href="index.html"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 9l8-6 8 6v8H2z M8 17v-5h4v5"/></svg><span>Dzisiaj</span></a></li>
+      <li><a class="nav-link" href="planner.html"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14v13H3z M3 9h14 M7 3v4 M13 3v4"/></svg><span>Planer</span></a></li>
+      <li><a class="nav-link" href="progress.html" aria-current="page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 17v-4 M10 17V8 M16 17V3"/></svg><span>Postęp</span></a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+  <header class="page-heading">
+    <h1>Twój postęp</h1>
+    <p>Statystyki i historia wykonanych zadań.</p>
+  </header>
+  <section aria-labelledby="stats-heading">
+    <h2 class="visually-hidden" id="stats-heading">Statystyki</h2>
+    <dl class="stats-grid">
+      <div class="card stat"><dt>Aktualna seria</dt><dd>2 dni</dd></div>
+      <div class="card stat"><dt>Zaliczone dni</dt><dd>2</dd></div>
+      <div class="card stat"><dt>Wykonane zadania</dt><dd>6</dd></div>
+    </dl>
+  </section>
+  <section class="card panel history" aria-labelledby="history-heading">
+    <h2 id="history-heading">Historia wykonanych zadań</h2>
+    <article class="history-day">
+      <div class="panel-heading">
+        <h3><time datetime="2026-12-07">7 grudnia 2026</time></h3>
+        <span class="completion">Dzień zaliczony</span>
+      </div>
+      <ul class="task-list">
+        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Uporządkować notatki</li>
+        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Sprawdzić wymagania projektu</li>
+      </ul>
+    </article>
+    <article class="history-day">
+      <div class="panel-heading">
+        <h3><time datetime="2026-12-06">6 grudnia 2026</time></h3>
+        <span class="completion">Dzień zaliczony</span>
+      </div>
+      <ul class="task-list">
+        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Rozpisać zakres projektu</li>
+        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Przygotować szkic nawigacji</li>
+      </ul>
+    </article>
+  </section>
+</main>
+</body>
+</html>

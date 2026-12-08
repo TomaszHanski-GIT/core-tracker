@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planer | Core Tracker</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+<header class="sidebar">
+  <div class="brand">
+    <img src="assets/logo.svg" width="30" height="30" alt="Cyjanowy znak ukończenia zadania">
+    <span>Core Tracker</span>
+  </div>
+  <nav class="site-nav" aria-label="Nawigacja główna">
+    <ul class="nav">
+      <li><a class="nav-link" href="index.html"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 9l8-6 8 6v8H2z M8 17v-5h4v5"/></svg><span>Dzisiaj</span></a></li>
+      <li><a class="nav-link" href="planner.html" aria-current="page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14v13H3z M3 9h14 M7 3v4 M13 3v4"/></svg><span>Planer</span></a></li>
+      <li><a class="nav-link" href="progress.html"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 17v-4 M10 17V8 M16 17V3"/></svg><span>Postęp</span></a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+  <header class="page-heading">
+    <h1>Zaplanuj dzień</h1>
+    <p>Wybierz datę i zapisz priorytety.</p>
+  </header>
+  <div class="page-grid planner-grid">
+    <section class="card panel calendar-panel" aria-labelledby="calendar-heading">
+      <div class="panel-heading">
+        <h2 id="calendar-heading">Grudzień 2026</h2>
+        <div class="calendar-actions">
+          <button class="btn icon-button" type="button" aria-label="Poprzedni miesiąc" disabled>‹</button>
+          <button class="btn icon-button" type="button" aria-label="Następny miesiąc" disabled>›</button>
+        </div>
+      </div>
+      <table class="calendar" aria-labelledby="calendar-heading">
+        <thead>
+          <tr>
+            <th scope="col" abbr="Poniedziałek">Pn</th>
+            <th scope="col" abbr="Wtorek">Wt</th>
+            <th scope="col" abbr="Środa">Śr</th>
+            <th scope="col" abbr="Czwartek">Cz</th>
+            <th scope="col" abbr="Piątek">Pt</th>
+            <th scope="col" abbr="Sobota">So</th>
+            <th scope="col" abbr="Niedziela">Nd</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr><td></td><td class="muted">1</td><td class="muted">2</td><td class="muted">3</td><td class="muted">4</td><td class="muted">5</td><td class="muted">6</td></tr>
+            <tr><td class="muted">7</td><td class="muted">8</td><td><time class="selected-day" datetime="2026-12-09" aria-label="9 grudnia, wybrana data">9</time></td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+            <tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+            <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+            <tr><td>28</td><td>29</td><td>30</td><td>31</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card panel" aria-labelledby="tasks-heading">
+      <div class="panel-heading">
+        <h2 id="tasks-heading"><time datetime="2026-12-09">Środa, 9 grudnia</time></h2>
+        <span class="muted small">1 z 3 miejsc</span>
+      </div>
+      <form aria-label="Przykładowe priorytety">
+        <ul class="task-list">
+          <li class="task">
+            <input class="form-check-input" type="checkbox" id="task-notes" disabled>
+            <label class="form-check-label" for="task-notes">Przejrzeć notatki</label>
+            <div class="task-actions">
+              <button class="btn icon-button" type="button" aria-label="Edytuj zadanie: Przejrzeć notatki" disabled><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 16l1-5L13 2l4 4-9 9z M11 4l4 4"/></svg></button>
+              <button class="btn icon-button" type="button" aria-label="Usuń zadanie: Przejrzeć notatki" disabled><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14 M7 5V3h6v2 M5 5l1 12h8l1-12 M8 8v5 M12 8v5"/></svg></button>
+            </div>
+          </li>
+          <li class="task task-empty">Wolne miejsce</li>
+          <li class="task task-empty">Wolne miejsce</li>
+        </ul>
+        <button class="btn add-task" type="button" disabled><span aria-hidden="true">+</span> Dodaj zadanie</button>
+      </form>
+    </section>
+  </div>
+</main>
+</body>
+</html>
