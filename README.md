@@ -1,66 +1,108 @@
 # Core Tracker
 
-Core Tracker to minimalistyczny planer osobisty, który pomaga skupić się na maksymalnie trzech priorytetach dziennie. Projekt powstaje indywidualnie na zaliczenie przedmiotu Techniki WWW na Uniwersytecie Jagiellońskim.
+Core Tracker to minimalistyczny planer osobisty, który pomaga skupić się na maksymalnie trzech najważniejszych zadaniach każdego dnia.
 
-## Funkcje
+Aplikacja powstała jako projekt indywidualny na przedmiot Techniki WWW na Uniwersytecie Jagiellońskim.
 
-| Widok | Funkcje |
+## Funkcjonalności
+
+### Dzisiaj
+- Dodawanie, edytowanie i usuwanie zadań.
+- Maksymalnie trzy priorytety dziennie.
+- Oznaczanie zadań jako wykonane.
+- Automatyczne aktualizowanie paska postępu.
+- Komunikat o zaliczeniu dnia po wykonaniu wszystkich zadań.
+
+### Planer
+- Kalendarz z możliwością wyboru daty.
+- Przechodzenie między miesiącami.
+- Planowanie zadań na kolejne dni.
+
+### Postęp
+- Historia wykonanych zadań.
+- Liczba zaliczonych dni.
+- Liczba wykonanych zadań.
+- Seria kolejnych zaliczonych dni.
+
+Dane są zapisywane lokalnie w przeglądarce za pomocą LocalStorage. Aplikacja nie wymaga zakładania konta ani korzystania z bazy danych. Dane nie są synchronizowane między urządzeniami.
+
+## Technologie
+
+- HTML5 – struktura strony.
+- CSS3 – wygląd i responsywność.
+- Bootstrap – stylizacja elementów interfejsu.
+- JavaScript – funkcjonalność aplikacji.
+- LocalStorage – przechowywanie danych.
+- Git i GitHub – kontrola wersji.
+
+## Struktura projektu
+
+| Plik | Przeznaczenie |
 | --- | --- |
-| Dashboard | Dodawanie, edycja i usuwanie maksymalnie trzech zadań na dziś. Oznaczanie zadań jako wykonane i automatyczna aktualizacja postępu. |
-| Planner | Kalendarz z wyborem dnia i zmianą miesiąca. Dodawanie, edycja i usuwanie maksymalnie trzech zadań na wybrany dzień. Zaplanowane zadania pojawiają się w widoku Dzisiaj w odpowiednim dniu. |
-| Progress | Historia wykonanych zadań według dat, liczba zaliczonych dni i wykonanych zadań oraz aktualna seria. |
+| index.html | Strona główna i dzisiejsze priorytety |
+| planner.html | Kalendarz i planowanie zadań |
+| progress.html | Historia i statystyki |
+| style.css | Wspólny arkusz stylów |
+| app.js | Logika aplikacji |
+| assets/ | Grafiki i logo |
+| mockups/ | Makiety aplikacji |
 
-Dzień jest zaliczony, gdy zaplanowano co najmniej jedno zadanie i wykonano wszystkie zadania z tego dnia. Dashboard wyświetla wtedy komunikat „Dzień zaliczony”. Aktualna seria obejmuje kolejne zaliczone dni do dziś włącznie, a jeśli dziś jeszcze nie został zaliczony, do wczoraj włącznie. Przerwa w tych dniach kończy serię.
+## Zastosowane rozwiązania
 
-Trzy widoki korzystają z jednego wpisu LocalStorage. Zadania pozostają w tej samej przeglądarce pod tym samym adresem witryny także po jej zamknięciu. Daty są wyznaczane w lokalnej strefie czasowej.
+Projekt wykorzystuje:
 
-Projekt wykorzystuje HTML5, CSS3, Bootstrap, Vanilla JavaScript, LocalStorage, Git i GitHub. Pliki można publikować jako stronę statyczną na GitHub Pages. Przy tworzeniu dokumentacji, makiet, interfejsu i logiki korzystano z pomocy AI (Codex).
+- Semantyczne elementy HTML, takie jak `nav`, `main`, `section` i `article`.
+- Hierarchiczną strukturę nagłówków.
+- CSS Grid oraz Flexbox do rozmieszczania elementów.
+- Media queries do dostosowania strony do wielkości ekranu.
+- Dziedziczenie właściwości CSS i kombinacje selektorów.
+- Pseudoklasy `:hover`, `:checked` i `:focus-visible`.
+- Pseudoelementy `::before` i `::after`.
+- Płynne przejścia za pomocą `transition`.
+- Komponenty Bootstrap, między innymi formularze, przyciski i pasek postępu.
 
-## Uruchomienie lokalne
+Dostępność strony wspierają teksty alternatywne grafik, etykiety formularzy, odpowiedni kontrast, widoczny fokus oraz możliwość obsługi za pomocą klawiatury.
 
-1. Otwórz terminal w katalogu projektu. Mając Python 3, uruchom polecenie `python -m http.server 8000 --bind 127.0.0.1`.
-2. Otwórz w przeglądarce `http://127.0.0.1:8000/`. Wszystkie trzy widoki korzystają wtedy z tego samego obszaru LocalStorage. Połączenie z internetem pozwala przeglądarce pobrać arkusz Bootstrap z CDN.
-3. Aby zatrzymać lokalny serwer plików, naciśnij `Ctrl+C` w terminalu.
+## Wygląd i responsywność
 
-## Wymagania akademickie
-
-1. Przygotować makiety przed implementacją i dodać je do repozytorium GitHub.
-2. Zaprojektować spójny, pragmatyczny i intuicyjny interfejs.
-3. Zapewnić minimum dwie podstrony lub sekcje z nawigacją. Projekt przewiduje trzy widoki.
-4. Zapewnić responsywność na komputerze i telefonie.
-5. Zastosować zarówno Flexbox, jak i CSS Grid.
-6. Zadbać o dostępność, w tym obsługę klawiaturą, widoczny fokus, kontrast i czytelne etykiety.
-7. Zachować hierarchię dokumentu HTML i nagłówków.
-8. Użyć semantycznych elementów HTML, m.in. `nav`, `section` i `article`.
-9. Zastosować dziedziczenie CSS i różne kombinacje selektorów.
-10. Umieścić grafiki z odpowiednimi atrybutami `alt`.
-11. Utrzymać spójną paletę kolorów.
-12. Użyć pseudoklas, np. `:hover`, i animacji lub płynnych przejść `transition`.
-13. Zróżnicować typografię przez dobór krojów, rozmiarów i grubości pisma.
-14. Wykorzystać komponenty Bootstrap, np. formularze lub modale.
-15. Zastosować pseudoelementy `::before` i `::after`.
-
-## Paleta Midnight & Cyan
+Aplikacja wykorzystuje paletę Midnight & Cyan. Wszystkie podstrony korzystają ze wspólnej kolorystyki, typografii i arkusza stylów.
 
 | Zastosowanie | Kolor |
 | --- | --- |
-| Tło główne | `#0C111A` |
-| Karty i panele | `#171F2C` |
-| Obramowania | `#2C3949` |
-| Tekst pomocniczy | `#93A4B8` |
-| Tekst główny | `#F4F7FB` |
-| Akcent | `#67D8ED` |
+| Tło główne | #0C111A |
+| Karty i panele | #171F2C |
+| Obramowania | #2C3949 |
+| Tekst pomocniczy | #93A4B8 |
+| Tekst główny | #F4F7FB |
+| Akcent | #67D8ED |
 
-Używaj tej palety we wszystkich widokach. Na przyciskach w kolorze akcentu stosuj ciemny tekst w kolorze tła głównego. Aktywna pozycja nawigacji ma tekst i ikonę w kolorze akcentu oraz tło z tego samego koloru przy 12% krycia.
+W wersji komputerowej nawigacja znajduje się po lewej stronie, natomiast w wersji mobilnej na dole ekranu.
 
 ## Makiety
 
+Przed rozpoczęciem implementacji przygotowano sześć makiet przedstawiających wygląd wszystkich podstron na komputerze i telefonie.
+
 | Widok | Komputer | Telefon |
-| --- | --- | --- |
-| Dashboard | [Dashboard na komputerze](mockups/dashboard-desktop.svg) | [Dashboard na telefonie](mockups/dashboard-mobile.svg) |
-| Planner | [Planner na komputerze](mockups/planner-desktop.svg) | [Planner na telefonie](mockups/planner-mobile.svg) |
-| Progress | [Progress na komputerze](mockups/progress-desktop.svg) | [Progress na telefonie](mockups/progress-mobile.svg) |
+| Dzisiaj | [Desktop](mockups/dashboard-desktop.svg) | [Mobile](mockups/dashboard-mobile.svg) |
+| Planer | [Desktop](mockups/planner-desktop.svg) | [Mobile](mockups/planner-mobile.svg) |
+| Postęp | [Desktop](mockups/progress-desktop.svg) | [Mobile](mockups/progress-mobile.svg) |
 
-Otwórz plik SVG z folderu `mockups` w przeglądarce, np. przeciągając go do okna Edge, Chrome lub Firefox. Makiety działają offline. Pokazują przykładowe dane, a widoczne na nich przyciski i pola są statyczne.
+## Uruchomienie lokalne
 
-Etap projektu i decyzje są zapisane w [PROJECT_STATUS.md](PROJECT_STATUS.md).
+W terminalu, w katalogu projektu, należy wykonać polecenie:
+
+```bash
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Następnie otworzyć w przeglądarce:
+
+http://127.0.0.1:8000/
+
+Do pobrania arkusza stylów Bootstrap wymagane jest połączenie z internetem.
+
+## Realizacja projektu
+
+Projekt rozwija mój wcześniejszy pomysł na osobisty planer. Określałem jego funkcjonalności, wybierałem wygląd interfejsu i testowałem działanie aplikacji.
+
+Podczas projektowania i implementacji korzystałem z pomocy ChatGPT oraz Codexa w Visual Studio Code.
