@@ -2,17 +2,25 @@
 
 Core Tracker to minimalistyczny planer osobisty, który pomaga skupić się na maksymalnie trzech priorytetach dziennie. Projekt powstaje indywidualnie na zaliczenie przedmiotu Techniki WWW na Uniwersytecie Jagiellońskim. Prezentacja odbędzie się 14 grudnia 2026 r. o 18.00.
 
-## Planowany zakres
+## Funkcje
 
 | Widok | Funkcje |
 | --- | --- |
 | Dashboard | Dodawanie, edycja i usuwanie maksymalnie trzech zadań na dziś. Oznaczanie zadań jako wykonane i automatyczna aktualizacja postępu. |
-| Planner | Wybór przyszłej daty oraz dodawanie, edycja i usuwanie maksymalnie trzech zadań na wybrany dzień. |
-| Progress | Historia wykonanych zadań, podstawowe statystyki i seria kolejnych zaliczonych dni. |
+| Planner | Kalendarz z wyborem dnia i zmianą miesiąca. Dodawanie, edycja i usuwanie maksymalnie trzech zadań na wybrany dzień. Zaplanowane zadania pojawiają się w widoku Dzisiaj w odpowiednim dniu. |
+| Progress | Historia wykonanych zadań według dat, liczba zaliczonych dni i wykonanych zadań oraz aktualna seria. |
 
-Dzień jest zaliczony, gdy zaplanowano co najmniej jedno zadanie i wykonano wszystkie zadania z tego dnia. Dashboard wyświetli wtedy komunikat „Dzień zaliczony”. Dane będą zapisywane lokalnie w przeglądarce za pomocą LocalStorage i dostępne po jej ponownym otwarciu.
+Dzień jest zaliczony, gdy zaplanowano co najmniej jedno zadanie i wykonano wszystkie zadania z tego dnia. Dashboard wyświetla wtedy komunikat „Dzień zaliczony”. Aktualna seria obejmuje kolejne zaliczone dni do dziś włącznie, a jeśli dziś jeszcze nie został zaliczony, do wczoraj włącznie. Przerwa w tych dniach kończy serię.
 
-Planowany stos to HTML5, CSS3, Bootstrap, Vanilla JavaScript i LocalStorage. Do wersjonowania posłużą Git i GitHub, a docelowym miejscem publikacji jest GitHub Pages. Projekt nie obejmuje Reacta, TypeScriptu, backendu, bazy danych ani logowania.
+Trzy widoki korzystają z jednego wpisu LocalStorage. Zadania pozostają w tej samej przeglądarce pod tym samym adresem witryny także po jej zamknięciu. Daty są wyznaczane w lokalnej strefie czasowej.
+
+Projekt wykorzystuje HTML5, CSS3, Bootstrap, Vanilla JavaScript, LocalStorage, Git i GitHub. Pliki można publikować jako stronę statyczną na GitHub Pages. Przy tworzeniu dokumentacji, makiet, interfejsu i logiki korzystano z pomocy AI (Codex).
+
+## Uruchomienie lokalne
+
+1. Otwórz terminal w katalogu projektu. Mając Python 3, uruchom polecenie `python -m http.server 8000 --bind 127.0.0.1`.
+2. Otwórz w przeglądarce `http://127.0.0.1:8000/`. Wszystkie trzy widoki korzystają wtedy z tego samego obszaru LocalStorage. Połączenie z internetem pozwala przeglądarce pobrać arkusz Bootstrap z CDN.
+3. Aby zatrzymać lokalny serwer plików, naciśnij `Ctrl+C` w terminalu.
 
 ## Wymagania akademickie
 

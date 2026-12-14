@@ -6,8 +6,9 @@
   <title>Postęp | Core Tracker</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
-<body>
+<body data-view="progress">
 <a class="skip-link" href="#main-content">Przejdź do treści</a>
 <header class="sidebar">
   <div class="brand">
@@ -27,36 +28,19 @@
     <h1>Twój postęp</h1>
     <p>Statystyki i historia wykonanych zadań.</p>
   </header>
+  <noscript><p class="message">Włącz JavaScript, aby korzystać z Core Trackera.</p></noscript>
+  <p id="page-error" class="message" role="alert"></p>
   <section aria-labelledby="stats-heading">
     <h2 class="visually-hidden" id="stats-heading">Statystyki</h2>
     <dl class="stats-grid">
-      <div class="card stat"><dt>Aktualna seria</dt><dd>2 dni</dd></div>
-      <div class="card stat"><dt>Zaliczone dni</dt><dd>2</dd></div>
-      <div class="card stat"><dt>Wykonane zadania</dt><dd>6</dd></div>
+      <div class="card stat"><dt>Aktualna seria</dt><dd id="streak">0 dni</dd></div>
+      <div class="card stat"><dt>Zaliczone dni</dt><dd id="completed-days">0</dd></div>
+      <div class="card stat"><dt>Wykonane zadania</dt><dd id="total-completed">0</dd></div>
     </dl>
   </section>
   <section class="card panel history" aria-labelledby="history-heading">
     <h2 id="history-heading">Historia wykonanych zadań</h2>
-    <article class="history-day">
-      <div class="panel-heading">
-        <h3><time datetime="2026-12-07">7 grudnia 2026</time></h3>
-        <span class="completion">Dzień zaliczony</span>
-      </div>
-      <ul class="task-list">
-        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Uporządkować notatki</li>
-        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Sprawdzić wymagania projektu</li>
-      </ul>
-    </article>
-    <article class="history-day">
-      <div class="panel-heading">
-        <h3><time datetime="2026-12-06">6 grudnia 2026</time></h3>
-        <span class="completion">Dzień zaliczony</span>
-      </div>
-      <ul class="task-list">
-        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Rozpisać zakres projektu</li>
-        <li class="task history-task"><span class="history-check" aria-hidden="true"></span>Przygotować szkic nawigacji</li>
-      </ul>
-    </article>
+    <div id="history-list"></div>
   </section>
 </main>
 </body>

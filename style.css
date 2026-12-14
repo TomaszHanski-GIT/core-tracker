@@ -8,6 +8,7 @@
   --accent: #67D8ED;
   --accent-tint: rgb(103 216 237 / 12%);
   --sidebar-width: 226px;
+  scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom));
 }
 
 * {
@@ -58,7 +59,10 @@ h3 {
   transform: none;
 }
 
-body :focus-visible {
+body :focus-visible,
+body .btn:focus-visible,
+body .form-control:focus-visible,
+body .form-check-input:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -153,6 +157,7 @@ main {
   font-size: .9375rem;
 }
 
+/* Grid rozkłada całe karty, a Flexbox wyrównuje elementy wewnątrz kart. */
 .page-grid {
   display: grid;
   gap: 1.25rem;
@@ -218,6 +223,10 @@ main {
   opacity: 1;
 }
 
+.task input:not(:disabled), .task input:not(:disabled) + label {
+  cursor: pointer;
+}
+
 .task .form-check-input:checked, .history-check {
   background: var(--accent);
   border-color: var(--accent);
@@ -270,11 +279,12 @@ main {
   height: 1.75rem;
   padding: 0;
   border: 0;
+  color: var(--muted);
 }
 
-.icon-button:disabled {
-  color: var(--muted);
-  opacity: 1;
+.icon-button:hover {
+  color: var(--accent);
+  background: var(--accent-tint);
 }
 
 .icon-button .icon {
@@ -282,10 +292,9 @@ main {
   height: .9375rem;
 }
 
-.add-task:disabled {
-  width: 100%;
+.primary-button,
+.primary-button:disabled {
   min-height: 2.625rem;
-  margin-top: 1.25rem;
   border: 1px solid var(--accent);
   border-radius: .5625rem;
   background: var(--accent);
@@ -293,6 +302,23 @@ main {
   font-size: .875rem;
   font-weight: 750;
   opacity: 1;
+}
+
+.primary-button:hover,
+.primary-button:active {
+  background: var(--text);
+  color: var(--background);
+}
+
+.primary-button:disabled {
+  border-color: var(--border);
+  background: var(--background);
+  color: var(--muted);
+}
+
+.add-task {
+  width: 100%;
+  margin-top: 1.25rem;
 }
 
 .progress-summary {
@@ -315,11 +341,11 @@ main {
 
 .day-progress .progress-bar {
   background: var(--accent);
+  transition: width .2s ease;
 }
 
-/* Stała wartość z makiety. Zastąpi ją wynik obliczany w JavaScript. */
-.example-progress {
-  width: 50%;
+.day-completion:not(:empty) {
+  margin-top: .75rem;
 }
 
 .calendar {
@@ -342,12 +368,29 @@ main {
   padding: 0;
 }
 
-.calendar .selected-day {
+.calendar-day {
   display: inline-grid;
   place-items: center;
-  width: 1.875rem;
-  height: 1.625rem;
+  width: min(100%, 2rem);
+  min-height: 1.75rem;
+  padding: 0;
+  border: 0;
   border-radius: .4375rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.calendar-day:hover {
+  background: var(--accent-tint);
+}
+
+.calendar-day[aria-current="date"] {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.calendar-day[aria-pressed="true"] {
   background: var(--accent);
   color: var(--background);
   font-weight: 800;
@@ -359,6 +402,7 @@ main {
   line-height: 1;
 }
 
+/* Podsumowanie i historia wykonanych zadań. */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -395,6 +439,10 @@ main {
   margin-top: 1.25rem;
 }
 
+.empty-history {
+  margin-top: 1rem;
+}
+
 .completion {
   font-size: .8125rem;
   font-weight: 700;
@@ -407,6 +455,62 @@ main {
   width: 1rem;
   height: 1rem;
   border-radius: .25rem;
+}
+
+/* Natywny dialog blokuje fokus poza formularzem i obsługuje Escape. */
+.task-dialog {
+  width: min(calc(100% - 2rem), 28rem);
+  max-height: calc(100dvh - 2rem);
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.task-dialog::backdrop {
+  background: rgb(12 17 26 / 80%);
+}
+
+.task-dialog .form-label {
+  display: block;
+  margin: 1rem 0 .375rem;
+}
+
+.task-dialog .form-control {
+  width: 100%;
+  padding: .5rem .75rem;
+  border: 1px solid var(--muted);
+  border-radius: .5rem;
+  background: var(--background);
+  color: var(--text);
+}
+
+.task-dialog .form-control[aria-invalid="true"] {
+  border-color: var(--accent);
+}
+
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+
+.secondary-button {
+  border: 1px solid var(--muted);
+  color: var(--text);
+}
+
+.secondary-button:hover {
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+
+.message:not(:empty) {
+  margin-block: .75rem;
+  color: var(--accent);
 }
 
 .visually-hidden {
@@ -486,7 +590,8 @@ main {
     padding: 1.5rem;
   }
 
-  .add-task:disabled {
+  .add-task {
+    align-self: flex-start;
     width: auto;
     min-width: 10.375rem;
   }
@@ -501,7 +606,8 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .site-nav .nav-link {
+  .site-nav .nav-link,
+  .day-progress .progress-bar {
     transition: none;
   }
 }
