@@ -1,6 +1,6 @@
 # Core Tracker
 
-Core Tracker to minimalistyczny planer osobisty, który pomaga skupić się na maksymalnie trzech priorytetach dziennie. Projekt powstaje indywidualnie na zaliczenie przedmiotu Techniki WWW na Uniwersytecie Jagiellońskim. Prezentacja odbędzie się 14 grudnia 2026 r. o 18.00.
+Core Tracker to minimalistyczny planer osobisty, który pomaga skupić się na maksymalnie trzech priorytetach dziennie. Projekt powstaje indywidualnie na zaliczenie przedmiotu Techniki WWW na Uniwersytecie Jagiellońskim.
 
 ## Funkcje
 
